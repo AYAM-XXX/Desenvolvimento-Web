@@ -54,40 +54,51 @@ nav a:hover{
     max-width: 150%;
     min-height: 40vh;
 }
-.sobre{
+.sobre {
     display: flex;
-    min-height: 20vh;
-
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    padding: 1rem;
 }
 .sobre ul{
     list-style-type: disc;
     padding-left: 2rem;
 }
-.sobre img{
-    width: 35rem;
-    height: 15rem;
-    
-}
-.divisor_sobre{
-    width: 0.1rem;
-    height: 11rem;
-    border: 1px solid black;
-    margin: 0rem 5rem;
-}
-.cursos{
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    flex-direction: column;
-}
-.tec{
-    display: flex;
-    align-items: center;
-    border: 1px solid black;
+.sobre img {
+    width: 25rem;
+    height: 10rem;
+    object-fit: cover;
     border-radius: 10px;
+}
+.divisor_sobre {
+    width: 2px;
+    height: 11rem;
+    background-color: #ccc;
+    margin: 0 1rem;
+    flex-shrink: 0;
+}
+.cursos {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
     gap: 15px;
-    padding: 15px;
-    margin: 0.5rem;
+    width: 100%;
+    min-width: 10rem;
+    max-width: 80rem;
+    margin: 0 auto;
+}
+.tec {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 1rem;
+    margin: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
 }
 .tec img{
     width: 5em;
@@ -98,5 +109,73 @@ nav a:hover{
 #items{
     display: flex;
     flex-direction: row;
+}
+h3{
+    color: #070738;
+}
+
+#titulo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#titulo div{
+    width: 5rem;
+    height: 0.4rem;
+    background-color: #16e0fb;
+    border-radius: 10px;
+
+}
+
+#titulo_lista {
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+}
+#titulo_lista div{
+    width: 5rem;
+    height: 0.4rem;
+    background-color: #16e0fb;
+    border-radius: 10px;
+
+}
+.sobre{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem 1rem;
+
+}
+.sobre img{
+    width: 25rem;
+    height: 10rem;
+    border-radius: 10px;
+}
+.lista_sobre {
+    list-style: none;
+    padding: 0;
+}
+
+.lista_sobre li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+.lista_sobre li::before {
+    content: "✓";
+    background-color: #08b653;
+    color: white;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-weight: bold;
+    flex-shrink: 0;
 }
 

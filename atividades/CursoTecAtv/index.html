@@ -31,6 +31,7 @@
         <section class="cursos">
             <div id="titulo">
                 <h3>Nossos cursos técnicos</h3>
+                <div></div>
             </div>
             <div id="items">
                 <div class="tec">
@@ -59,8 +60,11 @@
             </div>
         </section>
         <section class="sobre">
-            <div class="lista">
-                <h3>Por que estudar na Escola Tecnica</h3>
+            <div class="lista_sobre">
+                <div id="titulo_lista">
+                <h3>Por que estudar na Escola Tecnica?</h3>
+                <div></div>
+                </div>
                 <ul>
                     <li>Formação alinhada ao mercado.</li>
                     <li>Professores qualificados</li>
@@ -73,8 +77,55 @@
             <div class="divisor_sobre"></div>
             <img src="imagens/Modern Technical School Entrance.png" alt="escola moderna">
         </section>
-        <form action=""></form>
+        <section class="cursos_desc">
+            <h3>Cursos Disponiveis</h3>
+            <table border="1">
+                <tr>
+                    <th>Curso Técnico</th>
+                    <th>Duração</th>
+                    <th>Modalidade</th>
+                    <th>Turno</th>
+                </tr>
+                <tr>
+                    <td>Desenvolvimeto de Sistemas</td>
+                    <td>1200 horas</td>
+                    <td>Presencial/EAD</td>
+                    <td>manha/noite</td>
+                </tr>
+                <tr>
+                    <td>Administração</td>
+                    <td>1000 horas</td>
+                    <td>Presencial</td>
+                    <td>Manhã/Tarde</td>
+                </tr>
+                <tr>
+                    <td>Redes de Computadores</td>
+                    <td>1200 horas</td>
+                    <td>Presencial</td>
+                    <td>Tarde/Noite</td>
+                </tr>
+            </table>
+        </section>
+
+        <section class="curso_form">
+            <h3>Manifeste seu Interesse</h3>
+            <img src="imagens/bloco-de-anotacoes.png" alt="bloco de notas">
+            <p>Preencha o formulário e receba mais informações sobre nosos curos técnicos</p>
+            <form action="">
+                <input type="text" name="nome" id="nome" placeholder="Nome Completo" required>
+                <input type="tel" name="telefone" id="telefone" placeholder="Telefone" required>
+                <input type="email" name="email" id="email" placeholder="email">
+                <select name="curso" id="curso" required>
+                    <option value="" selected disabled>Selecione um Curso</option>
+                    <option value="administração">Tecnico em Administração</option>
+                    <option value="Desenvolvimento de Sistemas">Técnico em Desenvolvimento de Sistemas</option>
+                    <option value="Redes de Computadores">Técnico em Redes de Computadores</option>
+                </select>
+                <button type="submit">Enviar Solicitação</button>
+            </form>
+        </section>
     </main>
+    <footer></footer>
 
 </body>
 
