@@ -27,6 +27,25 @@
     <main>
         <section class="banner">
 
+            <div class="conteudo_banner">
+
+                <h1>
+                    Transforme seu futuro
+                    com a <span>educação profissional</span>
+                </h1>
+
+                <p>
+                    Cursos técnicos de qualidade, alinhados com o
+                    mercado de trabalho e com foco na sua carreira.
+                </p>
+
+                <a href="#cursos" class="botao_banner">
+                    Conheça nossos cursos
+                    <span>❯</span>
+                </a>
+
+            </div>
+
         </section>
         <section class="cursos">
             <div id="titulo">
@@ -62,8 +81,8 @@
         <section class="sobre">
             <div class="lista_sobre">
                 <div id="titulo_lista">
-                <h3>Por que estudar na Escola Tecnica?</h3>
-                <div></div>
+                    <h3>Por que estudar na Escola Tecnica?</h3>
+                    <div></div>
                 </div>
                 <ul>
                     <li>Formação alinhada ao mercado.</li>
@@ -78,7 +97,11 @@
             <img src="imagens/Modern Technical School Entrance.png" alt="escola moderna">
         </section>
         <section class="cursos_desc">
-            <h3>Cursos Disponiveis</h3>
+            <div id="titulo_curso_desc">
+                <h3>Cursos Disponiveis</h3>
+                <div></div>
+            </div>
+
             <table border="1">
                 <tr>
                     <th>Curso Técnico</th>
@@ -107,25 +130,95 @@
             </table>
         </section>
 
+
         <section class="curso_form">
-            <h3>Manifeste seu Interesse</h3>
-            <img src="imagens/bloco-de-anotacoes.png" alt="bloco de notas">
-            <p>Preencha o formulário e receba mais informações sobre nosos curos técnicos</p>
+
+            <div id="informacoes">
+
+                <div class="titulo_curso_form">
+                    <h3>Manifeste seu Interesse</h3>
+                    <div></div>
+                </div>
+
+                <div id="img_form">
+                    <img src="imagens/bloco-de-anotacoes.png" alt="Bloco de notas">
+                    <p>Preencha o formulário e receba mais informações sobre nossos cursos técnicos.</p>
+                </div>
+
+            </div>
+
             <form action="">
+
                 <input type="text" name="nome" id="nome" placeholder="Nome Completo" required>
+
                 <input type="tel" name="telefone" id="telefone" placeholder="Telefone" required>
-                <input type="email" name="email" id="email" placeholder="email">
+
+                <input type="email" name="email" id="email" placeholder="E-mail">
+
                 <select name="curso" id="curso" required>
                     <option value="" selected disabled>Selecione um Curso</option>
-                    <option value="administração">Tecnico em Administração</option>
-                    <option value="Desenvolvimento de Sistemas">Técnico em Desenvolvimento de Sistemas</option>
-                    <option value="Redes de Computadores">Técnico em Redes de Computadores</option>
+                    <option value="administração">Técnico em Administração</option>
+                    <option value="desenvolvimento">Técnico em Desenvolvimento de Sistemas</option>
+                    <option value="redes">Técnico em Redes de Computadores</option>
                 </select>
+
                 <button type="submit">Enviar Solicitação</button>
+
             </form>
+
         </section>
+
     </main>
-    <footer></footer>
+    <footer class="rodape">
+
+        <div class="rodape-conteudo">
+            <div class="rodape-logo">
+                <img src="imagens/colegas-de-classe (2).png" alt="Logo da escola">
+
+                <div>
+                    <h3>Escola Técnica</h3>
+                    <p>Cursos Técnicos Profissionais</p>
+                </div>
+            </div>
+
+            <div class="rodape-divisor"></div>
+            <div class="rodape-item">
+                <span>☎</span>
+                <p>(11) 4002-8922</p>
+            </div>
+
+            <div class="rodape-divisor"></div>
+
+            <div class="rodape-item">
+                <span>✉</span>
+                <p>contato@escolatecnica.com.br</p>
+            </div>
+
+            <div class="rodape-divisor"></div>
+
+            <div class="rodape-item endereco">
+                <span>📍</span>
+                <p>
+                    Rua das Tecnologias, 123<br>
+                    Centro – São Paulo/SP
+                </p>
+            </div>
+
+            <div class="rodape-divisor"></div>
+
+            <div class="rodape-redes">
+                <a href="#" aria-label="YouTube">▶</a>
+                <a href="#" aria-label="Instagram">◎</a>
+                <a href="#" aria-label="LinkedIn">in</a>
+            </div>
+
+        </div>
+
+        <div class="direitos">
+            <p>© 2025 Escola Técnica. Todos os direitos reservados.</p>
+        </div>
+
+    </footer>
 
 </body>
 
