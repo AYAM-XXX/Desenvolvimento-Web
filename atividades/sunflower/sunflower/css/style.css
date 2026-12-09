@@ -41,6 +41,7 @@ header {
     align-items: center;
     padding: 30px 50px;
     color: var(--cor-primaria);
+    font-size: 30px;
 }
 
 nav ul {
@@ -70,7 +71,7 @@ nav a {
 .frase{
     display: flex;
     position: relative;
-    top:10%;
+    top:20%;
     left: 10%;
     flex-direction: column;
     z-index: 1;
@@ -117,14 +118,56 @@ nav a {
 }
 
 
-@media (max-width: 480px) {
+@media (max-width: 1200px) {
     .sobre {
         grid-template-columns: 1fr;
     }
+        .card {
+        flex-direction: column;
+    }
+
+    .card img {
+        width: 100%;
+    }
+
+    .frase_card h3 {
+        font-size: 28px;
+    }
+
+    .frase_card p {
+        font-size: 18px;
+    }
+    .frase{
+        font-size: 20px;
+        display: flex;
+        position: relative;
+        top:30%;
+        left: 10%;
+    }
+    header{
+        font-size: 20px;
+    }
 }
 
-@media (max-width: 768px) {
-    .sobre {
-        grid-template-columns: repeat(2, 1fr);
+@media (max-width: 600px) {
+    .card {
+        flex-direction: column;
+    }
+
+    .card img {
+        width: 100%;
+    }
+
+    .frase_card h3 {
+        font-size: 28px;
+    }
+
+    .frase_card p {
+        font-size: 18px;
+    }
+        .frase{
+        font-size: 10px;
+        display: flex;
+        flex-direction: column;
     }
 }
