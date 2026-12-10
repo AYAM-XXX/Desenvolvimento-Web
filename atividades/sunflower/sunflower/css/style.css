@@ -166,6 +166,9 @@ nav a {
     header {
         font-size: 20px;
     }
+    .frase{
+        font-size: 1rem;
+    }
 }
 
 @media (max-width: 680px) {
@@ -198,6 +201,9 @@ nav a {
         display: flex;
         flex-direction: column;
     }
+        .frase{
+        font-size: 0.7rem;
+    }
 }
 
 @media (max-width: 400px){
@@ -206,5 +212,8 @@ nav a {
         padding: 5%;
         margin: 0;
         gap: 3%;
+    }
+        .frase{
+        font-size: 0.5rem;
     }
 }
