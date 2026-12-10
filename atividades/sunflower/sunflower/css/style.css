@@ -197,12 +197,11 @@ nav a {
     }
 
     .frase {
-        font-size: 10px;
+        font-size: 1rem;
         display: flex;
         flex-direction: column;
-    }
-        .frase{
-        font-size: 0.7rem;
+        top: 30%;
+        left: 5%;
     }
 }
 
@@ -213,7 +212,11 @@ nav a {
         margin: 0;
         gap: 3%;
     }
-        .frase{
-        font-size: 0.5rem;
+    .frase {
+        font-size: 1rem;
+        display: flex;
+        flex-direction: column;
+        top: 30%;
+        left: 0%;
     }
 }
